@@ -57,3 +57,11 @@ coverage.xml
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Local root content (temporarily ignored)
+/utils/
+/courses/intro-to-ml/
+
+# Synced Google Drive course materials
+/private-materials/
+/courses/*/private-materials/
